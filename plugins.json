@@ -938,6 +938,28 @@
     "fileSize": 55121
   },
   {
+    "version": 1,
+    "internalName": "Animetsu",
+    "name": "Animetsu",
+    "pluginClassName": "com.allforu.AnimetsuPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v1.cs3",
+    "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
+    "iconUrl": "https://animetsu.site/android-chrome-512x512.png",
+    "fileHash": "sha256-76dbfee4f2ce9b88b882f48b74e88dcc18ff5589d10a0960cf5df8a22b44f99f",
+    "fileSize": 65489
+  },
+  {
     "version": 7,
     "internalName": "WatchAnimeWorld",
     "name": "WatchAnimeWorld",

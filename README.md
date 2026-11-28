@@ -81,6 +81,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Bombuj | Movie, TvSeries | 7 | Working |
 | OFC Movies | Movie, TvSeries, Anime, AnimeMovie, Live | 9 | Working |
 | AnimeVillage | Anime, AnimeMovie | 7 | Working |
+| Animetsu | Anime, AnimeMovie | 1 | Working |
 | WatchAnimeWorld | Anime, AnimeMovie | 7 | Working |
 | QuickPlay | TvSeries | 2 | Working |
 

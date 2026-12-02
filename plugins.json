@@ -938,7 +938,7 @@
     "fileSize": 55121
   },
   {
-    "version": 1,
+    "version": 2,
     "internalName": "Animetsu",
     "name": "Animetsu",
     "pluginClassName": "com.allforu.AnimetsuPlugin",
@@ -953,11 +953,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v1.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
     "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
     "iconUrl": "https://animetsu.site/android-chrome-512x512.png",
-    "fileHash": "sha256-76dbfee4f2ce9b88b882f48b74e88dcc18ff5589d10a0960cf5df8a22b44f99f",
-    "fileSize": 65489
+    "fileHash": "sha256-5f49077e5fe180e7f83e261f5674dc926d1db2261195daa675bb4f7b6b75a663",
+    "fileSize": 71866
   },
   {
     "version": 7,

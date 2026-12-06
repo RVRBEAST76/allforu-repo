@@ -74,7 +74,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Bilibili | Others, Movie, TvSeries | 9 | Working |
 | HindiDrama | AsianDrama, TvSeries, Movie | 8 | Working |
 | NextGenTV | Movie, TvSeries | 12 | Working |
-| Stream4Liv | Live, Movie | 8 | Working |
+| Stream4Liv | Live, Movie | 9 | Working |
 | HDMozi | Movie, TvSeries | 7 | Working |
 | Dizipal | TvSeries | 6 | Working |
 | Movies Ni Pipay | Movie, TvSeries | 6 | Working |

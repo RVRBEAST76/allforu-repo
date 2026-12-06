@@ -783,7 +783,7 @@
     "fileSize": 85670
   },
   {
-    "version": 5,
+    "version": 6,
     "internalName": "Stream4Liv",
     "name": "Stream4Liv",
     "pluginClassName": "com.allforu.Stream4LivPlugin",
@@ -798,11 +798,11 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v5.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v6.cs3",
     "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/stream4liv.png",
-    "fileHash": "sha256-d87c8202fa80354adeabdf7d3a8735330cebf755830e0e86a0f3dfc39d3d779f",
-    "fileSize": 87943
+    "fileHash": "sha256-032071b298eebfac23771d160326d38d744f79157bf43f8af2e911b062798ef5",
+    "fileSize": 92201
   },
   {
     "version": 7,

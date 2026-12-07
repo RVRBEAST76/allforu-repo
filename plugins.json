@@ -783,6 +783,27 @@
     "fileSize": 85670
   },
   {
+    "version": 1,
+    "internalName": "BBLive",
+    "name": "BB Live",
+    "pluginClassName": "com.allforu.BBLivePlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/BBLive-v1.cs3",
+    "description": "BB Live - Bigg Boss Tamil, Telugu & Malayalam 24x7 live mirrors with landscape cards",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/bblive.png",
+    "fileHash": "sha256-7a1ed156ad486264f2b27b2f475b798b1ab523b5a8aa1aae8831f08cb3efec99",
+    "fileSize": 45663
+  },
+  {
     "version": 10,
     "internalName": "Stream4Liv",
     "name": "Stream4Liv",

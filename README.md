@@ -76,7 +76,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | NextGenTV | Movie, TvSeries | 12 | Working |
 | BB Live | Live | 1 | Working |
 | Stream4Liv | Live, Movie | 10 | Working |
-| Live4U | Live, Movie, TvSeries | 3 | Working |
+| Live4U | Live, Movie, TvSeries | 4 | Working |
 | HDMozi | Movie, TvSeries | 7 | Working |
 | Dizipal | TvSeries | 6 | Working |
 | Movies Ni Pipay | Movie, TvSeries | 6 | Working |

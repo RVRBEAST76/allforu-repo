@@ -826,6 +826,29 @@
     "fileSize": 96223
   },
   {
+    "version": 1,
+    "internalName": "Live4U",
+    "name": "Live4U",
+    "pluginClassName": "com.allforu.Live4UPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v1.cs3",
+    "description": "Live4U - Stalker IPTV: 113 Live TV genres and 131 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/live4u.png",
+    "fileHash": "sha256-15e9d066ad90344ae8bec318e46be9c3d493053d017383e9e315f96de3416de4",
+    "fileSize": 90185
+  },
+  {
     "version": 7,
     "internalName": "HDMozi",
     "name": "HDMozi",

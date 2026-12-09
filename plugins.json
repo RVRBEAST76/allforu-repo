@@ -826,7 +826,7 @@
     "fileSize": 96223
   },
   {
-    "version": 2,
+    "version": 3,
     "internalName": "Live4U",
     "name": "Live4U",
     "pluginClassName": "com.allforu.Live4UPlugin",
@@ -842,11 +842,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v2.cs3",
-    "description": "Live4U - Stalker IPTV: 113 Live TV genres and 131 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v3.cs3",
+    "description": "Live4U - Stalker IPTV: 110 Live TV genres and 122 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/live4u.png",
-    "fileHash": "sha256-876136b0622bd307e87d8cdbeaee1bd353f655afc199545dc19857ce482967ca",
-    "fileSize": 90793
+    "fileHash": "sha256-f2dca8585d14dbdd417bec1b835d449ef7046aee03648b05e379f0272dd68f14",
+    "fileSize": 90458
   },
   {
     "version": 7,

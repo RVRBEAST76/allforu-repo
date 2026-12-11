@@ -826,7 +826,7 @@
     "fileSize": 96223
   },
   {
-    "version": 4,
+    "version": 5,
     "internalName": "Live4U",
     "name": "Live4U",
     "pluginClassName": "com.allforu.Live4UPlugin",
@@ -837,16 +837,14 @@
       "AllForU"
     ],
     "tvTypes": [
-      "Live",
-      "Movie",
-      "TvSeries"
+      "Live"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v4.cs3",
-    "description": "Live4U - Stalker IPTV: 110 Live TV genres and 122 VOD categories, language-group providers, per-category rows, Tamil/Telugu/Malayalam/Hindi, HLS playback",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v5.cs3",
+    "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH/HLS",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/live4u.png",
-    "fileHash": "sha256-e6377f9e573012cd719db8a2989910e8dad635c949062c8fb274d287f5007e36",
-    "fileSize": 92018
+    "fileHash": "sha256-053b038629c80b7bba2180a015007124deb11f3897ecd3a98d22517af8a58111",
+    "fileSize": 55318
   },
   {
     "version": 7,

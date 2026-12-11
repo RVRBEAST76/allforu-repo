@@ -914,7 +914,7 @@
     "fileSize": 57391
   },
   {
-    "version": 7,
+    "version": 8,
     "internalName": "MicroTV",
     "name": "MicroTV",
     "pluginClassName": "com.allforu.MicroTvPlugin",
@@ -928,11 +928,11 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MicroTV-v7.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MicroTV-v8.cs3",
     "description": "MicroTV - Short dramas, vertical reels & full episodes (Hindi/Bangla)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-9d72dd8f9afdf1e884aec3d5e99c3e2ebbcbe4be9f574c7005a6e45da01970fd",
-    "fileSize": 44340
+    "fileHash": "sha256-32401c3ef6edd1e509fa11b9daab60b721d0fe10a991a3597c9671d61210e039",
+    "fileSize": 43772
   },
   {
     "version": 7,

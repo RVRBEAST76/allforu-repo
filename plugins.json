@@ -826,7 +826,7 @@
     "fileSize": 96223
   },
   {
-    "version": 6,
+    "version": 7,
     "internalName": "Live4U",
     "name": "Live4U",
     "pluginClassName": "com.allforu.Live4UPlugin",
@@ -840,11 +840,11 @@
       "Live"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v6.cs3",
-    "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH/HLS",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v7.cs3",
+    "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH + HLS",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/live4u.png",
-    "fileHash": "sha256-14c92ac28b107c3eac9b0155aebe4b23f4465cc0230386de2447acf268600aaa",
-    "fileSize": 55963
+    "fileHash": "sha256-134d1567d591ea649fbd0de5d36a769e50978f485ac8dd2d84b3e39cbde2c548",
+    "fileSize": 55422
   },
   {
     "version": 7,

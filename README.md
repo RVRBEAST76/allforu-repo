@@ -42,7 +42,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | All4U Rate | Movie | 16 | Working |
 | NoirX | Movie, TvSeries | 12 | Working |
 | MovieBox | Movie, TvSeries | 96 | Working |
-| AllOtt | Movie, TvSeries | 14 | Working |
+| AllOtt | Movie, TvSeries | 15 | Working |
 | JioTV | Movie, TvSeries | 52 | Working |
 | M3U Player | Movie, TvSeries | 35 | Working |
 | Re:ANIME | AnimeMovie, Anime, OVA | 37 | Working |

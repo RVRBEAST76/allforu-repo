@@ -80,7 +80,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | HDMozi | Movie, TvSeries | 7 | Working |
 | Dizipal | TvSeries | 6 | Working |
 | Movies Ni Pipay | Movie, TvSeries | 6 | Working |
-| MicroTV | Movie | 7 | Working |
+| MicroTV | Movie | 8 | Working |
 | Bombuj | Movie, TvSeries | 7 | Working |
 | OFC Movies | Movie, TvSeries, Anime, AnimeMovie, Live | 9 | Working |
 | AnimeVillage | Anime, AnimeMovie | 7 | Working |

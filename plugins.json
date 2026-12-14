@@ -65,7 +65,7 @@
     "pluginClassName": "com.allforu.StreamBoxPlugin"
   },
   {
-    "version": 12,
+    "version": 13,
     "internalName": "AllOtt",
     "name": "AllOtt",
     "pluginClassName": "com.allforu.allott.AllOttPlugin",
@@ -80,11 +80,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v13.cs3",
     "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-ff90e2c4aa4ffacbe234a5c6e64a4fafcb285469c094f334d289b3b0ba8433bb",
-    "fileSize": 113869
+    "fileHash": "sha256-139bd3d0aa1389cf110854fb03fac4e1a37c5b5ef7ad4e19bf9db340590106de",
+    "fileSize": 114144
   },
   {
     "version": 52,

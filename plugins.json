@@ -783,7 +783,7 @@
     "fileSize": 85670
   },
   {
-    "version": 2,
+    "version": 3,
     "internalName": "Cinebetix",
     "name": "Cinebetix",
     "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -801,11 +801,11 @@
       "Live"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v2.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v3.cs3",
     "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino) con filas por seccion, busqueda e infinite scroll",
     "iconUrl": "https://www.cinebetix.com/icon-512.png",
-    "fileHash": "sha256-6b68a2efe861c3bcc7ff2f59eabe2c33a006774891762d7be39261ab456ec08f",
-    "fileSize": 50051
+    "fileHash": "sha256-3acaccedd74ac5df3740f14978a0c78c8d224ca60c655abdb1d8d807808a9719",
+    "fileSize": 50922
   },
   {
     "version": 1,

@@ -808,7 +808,7 @@
     "fileSize": 50922
   },
   {
-    "version": 1,
+    "version": 2,
     "internalName": "AllTV4U",
     "name": "AllTV4U",
     "pluginClassName": "com.allforu.AllTv4uPlugin",
@@ -824,11 +824,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v1.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
     "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
-    "fileHash": "sha256-dc81df18a27e0e329af3e5a7a9c9e4391b4e2bfa37c7e51afa9463971e1ad153",
-    "fileSize": 92375
+    "fileHash": "sha256-ad5a996b4486e326cc826703658a94bab76e1005d824e9a5610efeef022f200c",
+    "fileSize": 92586
   },
   {
     "version": 1,

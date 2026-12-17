@@ -74,7 +74,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Bilibili | Others, Movie, TvSeries | 9 | Working |
 | HindiDrama | AsianDrama, TvSeries, Movie | 8 | Working |
 | NextGenTV | Movie, TvSeries | 12 | Working |
-| Cinebetix | Movie, TvSeries, Anime, AnimeMovie, Live | 4 | Working |
+| Cinebetix | Movie, TvSeries, Anime, AnimeMovie, Live | 5 | Working |
 | AllTV4U | Live, Movie, TvSeries | 9 | Working |
 | BB Live | Live | 1 | Working |
 | Stream4Liv | Live, Movie | 10 | Working |

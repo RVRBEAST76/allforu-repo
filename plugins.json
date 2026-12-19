@@ -643,6 +643,28 @@
     "fileSize": 47136
   },
   {
+    "version": 1,
+    "internalName": "KissAsianTV",
+    "name": "KissAsianTV",
+    "pluginClassName": "com.allforu.KissAsianTVPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "zh",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsianTV-v1.cs3",
+    "description": "KissAsianTV - Asian dramas & movies with direct HLS",
+    "iconUrl": "https://kissasian.com.gr/wp-content/uploads/2026/10/cropped-kiss-icon-150x150-1-300x300.png",
+    "fileHash": "sha256-8f1ed154809b9f5f2c37566c91f10d5febb37471ed9860c4b61c3f06ff6dc8f5",
+    "fileSize": 47169
+  },
+  {
     "version": 12,
     "internalName": "LaMovie",
     "name": "LaMovie",

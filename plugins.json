@@ -621,7 +621,7 @@
     "fileSize": 69704
   },
   {
-    "version": 10,
+    "version": 11,
     "internalName": "KissAsian",
     "name": "KissAsian",
     "pluginClassName": "com.allforu.KissAsianPlugin",
@@ -636,11 +636,11 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v10.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v11.cs3",
     "description": "KissAsian - Asian dramas & movies with direct HLS",
     "iconUrl": "https://kissasian.gr/wp-content/uploads/2026/10/cropped-kiss-icon-150x150-1-300x300.png",
-    "fileHash": "sha256-6e6b788caa1071d4fc8f15598d6f70b39c7eab1b7fed78da19dbf82d24b10f1a",
-    "fileSize": 47136
+    "fileHash": "sha256-94d16c8b3bce74ce1afdc006e982eb23ed0f16d56919786cd1a3959bbaeda5cd",
+    "fileSize": 53951
   },
   {
     "version": 2,

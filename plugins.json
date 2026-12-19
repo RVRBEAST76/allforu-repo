@@ -334,7 +334,7 @@
     "fileSize": 103247
   },
   {
-    "version": 14,
+    "version": 15,
     "internalName": "Comix",
     "name": "Comix",
     "pluginClassName": "com.allforu.ComixPlugin",
@@ -349,11 +349,11 @@
       "Others"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v14.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v15.cs3",
     "description": "Comix - Read manhwa, manhua & manga online (premium in-app reader)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/comix.png",
-    "fileHash": "sha256-acc0faf02dba4c08c7c64cbd426180b8e789672a0544110833905c1e732396ea",
-    "fileSize": 69783
+    "fileHash": "sha256-57a154426af557d77c2a36b500c63400f5a5c6daab6fb67d5668d07c22c2322a",
+    "fileSize": 69787
   },
   {
     "version": 13,

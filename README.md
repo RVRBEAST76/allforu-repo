@@ -68,7 +68,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | YummyAni | Anime, AnimeMovie | 10 | Working |
 | PiratexPlay | Anime, AnimeMovie, Movie, TvSeries | 14 | Working |
 | KissAsian | TvSeries, Movie | 10 | Working |
-| KissAsianTV | TvSeries, Movie | 1 | Working |
+| KissAsianTV | TvSeries, Movie | 2 | Working |
 | LaMovie | Movie, TvSeries, Anime, AnimeMovie | 12 | Working |
 | TamilTvToons | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |
 | PelishaxPro | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |

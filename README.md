@@ -41,7 +41,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 |------|----------|---------|--------|
 | All4U Rate | Movie | 16 | Working |
 | NoirX | Movie, TvSeries | 12 | Working |
-| MovieBox | Movie, TvSeries | 96 | Working |
+| MovieBox | Movie, TvSeries | 97 | Working |
 | AllOtt | Movie, TvSeries | 12 | Working |
 | JioTV | Movie, TvSeries | 52 | Working |
 | M3U Player | Movie, TvSeries | 35 | Working |

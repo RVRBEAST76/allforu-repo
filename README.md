@@ -48,13 +48,13 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Re:ANIME | AnimeMovie, Anime, OVA | 37 | Working |
 | An1me | Anime, AnimeMovie | 6 | Working |
 | AnimeAv1 | Anime, AnimeMovie | 19 | Working |
-| Latanime | Anime, AnimeMovie | 19 | Working |
+| Latanime | Anime, AnimeMovie | 20 | Working |
 | Netcinez | Movie, TvSeries | 19 | Working |
 | Chikianimation | Movie, Anime | 18 | Working |
 | OHLI24 | Anime, AnimeMovie | 18 | Working |
 | AniVortex | Anime, AnimeMovie, Movie, TvSeries | 20 | Working |
 | AllDubz | Movie, TvSeries, Anime, AnimeMovie | 20 | Working |
-| Comix | Anime, Others | 13 | Working |
+| Comix | Anime, Others | 15 | Working |
 | SmartTube | Others, Movie | 13 | Working |
 | SimpMusic | Music | 10 | Working |
 | EgyBest | Movie, TvSeries | 11 | Working |
@@ -72,19 +72,16 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | TamilTvToons | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |
 | PelishaxPro | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |
 | Bilibili | Others, Movie, TvSeries | 9 | Working |
-| HindiDrama | AsianDrama, TvSeries, Movie | 8 | Working |
+| HindiDrama | AsianDrama, TvSeries, Movie | 10 | Working |
 | NextGenTV | Movie, TvSeries | 12 | Working |
-| Cinebetix | Movie, TvSeries, Anime, AnimeMovie, Live | 12 | Working |
+| Cinebetix | Movie, TvSeries, Anime, AnimeMovie, Live | 13 | Working |
 | AllTV4U | Live, Movie, TvSeries | 9 | Working |
 | BB Live | Live | 1 | Working |
-| Stream4Liv | Live, Movie | 10 | Working |
-| Live4U | Live | 7 | Working |
 | HDMozi | Movie, TvSeries | 7 | Working |
 | Dizipal | TvSeries | 6 | Working |
 | Movies Ni Pipay | Movie, TvSeries | 6 | Working |
 | MicroTV | Movie | 8 | Working |
 | Bombuj | Movie, TvSeries | 7 | Working |
-| OFC Movies | Movie, TvSeries, Anime, AnimeMovie, Live | 9 | Working |
 | AnimeVillage | Anime, AnimeMovie | 7 | Working |
 | Animetsu | Anime, AnimeMovie | 2 | Working |
 | WatchAnimeWorld | Anime, AnimeMovie | 7 | Working |

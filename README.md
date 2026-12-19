@@ -69,7 +69,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | PiratexPlay | Anime, AnimeMovie, Movie, TvSeries | 14 | Working |
 | KissAsian | TvSeries, Movie | 11 | Working |
 | KissAsianTV | TvSeries, Movie | 2 | Working |
-| 1Waves | Movie, TvSeries | 2 | Working |
+| 1Waves | Movie, TvSeries | 3 | Working |
 | LaMovie | Movie, TvSeries, Anime, AnimeMovie | 12 | Working |
 | TamilTvToons | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |
 | PelishaxPro | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |

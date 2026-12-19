@@ -665,7 +665,7 @@
     "fileSize": 53973
   },
   {
-    "version": 1,
+    "version": 2,
     "internalName": "OneWaves",
     "name": "1Waves",
     "pluginClassName": "com.allforu.OneWavesPlugin",
@@ -680,11 +680,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OneWaves-v1.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OneWaves-v2.cs3",
     "description": "1Waves - Movies, TV shows & anime free in HD (multi-server, multi-language, subtitles)",
-    "iconUrl": "https://1waves.gd/favicon/povi-192.png",
-    "fileHash": "sha256-960872be88026ea7bbdbcaaf044ab67bc721e9491cd5fb45be628a342a8f83fd",
-    "fileSize": 51298
+    "iconUrl": "https://1waves.gd/maskable_icon_x512.png",
+    "fileHash": "sha256-cf8547b79e18edf5209d08cfc73802f561ba654d8b884289e5718ee5bc6bad51",
+    "fileSize": 55992
   },
   {
     "version": 1,

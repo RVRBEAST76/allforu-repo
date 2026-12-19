@@ -687,28 +687,6 @@
     "fileSize": 55992
   },
   {
-    "version": 1,
-    "internalName": "DuaFile",
-    "name": "DuaFile",
-    "pluginClassName": "com.allforu.DuaFilePlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/DuaFile-v1.cs3",
-    "description": "DuaFile - Stream & download movies & series in HD (multi-server, multi-language, subtitles)",
-    "iconUrl": "https://download.duafile.com/static/apple-touch-icon.png?v=2",
-    "fileHash": "sha256-f6d3af8ef91a8bb0798fcc2e4e7f20cd3fe79ac4af5395aafed99b3077fdea14",
-    "fileSize": 52730
-  },
-  {
     "version": 12,
     "internalName": "LaMovie",
     "name": "LaMovie",

@@ -67,7 +67,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Kinogo | Movie, TvSeries | 11 | Working |
 | YummyAni | Anime, AnimeMovie | 10 | Working |
 | PiratexPlay | Anime, AnimeMovie, Movie, TvSeries | 14 | Working |
-| KissAsian | TvSeries, Movie | 10 | Working |
+| KissAsian | TvSeries, Movie | 11 | Working |
 | KissAsianTV | TvSeries, Movie | 2 | Working |
 | LaMovie | Movie, TvSeries, Anime, AnimeMovie | 12 | Working |
 | TamilTvToons | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |

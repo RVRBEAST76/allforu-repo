@@ -44,10 +44,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
-    "fileHash": "sha256-dba3dfa0a73278b366e787dab4c84e2bf15d63bd80f6dae5664bfeabc5d01dd0",
+    "fileHash": "sha256-45167dae9cf881112e075ab75fd3a4f35d2ae5378a75ecd6a163c6a889dd2dd4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "fileSize": 96456,
+    "fileSize": 101728,
     "status": 1,
     "language": "en",
     "authors": [
@@ -57,10 +57,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 96,
+    "version": 97,
     "internalName": "MovieBox",
     "description": "MovieBox - Movies, Series & Anime in Tamil, English, Hindi, Telugu, Malayalam & more",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v96.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v97.cs3",
     "name": "MovieBox",
     "pluginClassName": "com.allforu.StreamBoxPlugin"
   },

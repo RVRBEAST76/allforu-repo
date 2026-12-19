@@ -198,7 +198,7 @@
     "fileSize": 44550
   },
   {
-    "version": 19,
+    "version": 20,
     "internalName": "Latanime",
     "name": "Latanime",
     "pluginClassName": "com.allforu.LatanimePlugin",
@@ -213,11 +213,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Latanime-v19.cs3",
-    "description": "Latanime - Anime en espanol latino (sub & doblaje)",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Latanime-v20.cs3",
+    "description": "Latanime - Anime en espanol latino (sub & doblaje). v20 fixed directory/list titles, episodes and Voe/MixDrop/Lulu playback",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/latanime.png",
-    "fileHash": "sha256-e46c994185febab36adb97cd6228222cb051e517586ae2c242610db564372fe8",
-    "fileSize": 41560
+    "fileHash": "sha256-bf9f9655d45c8cb7fd1b2c05cc1c477e54f8a5878983f4e6d8362b65dd9a2675",
+    "fileSize": 45682
   },
   {
     "version": 19,
@@ -738,7 +738,7 @@
     "fileSize": 58362
   },
   {
-    "version": 8,
+    "version": 9,
     "internalName": "HindiDrama",
     "name": "HindiDrama",
     "pluginClassName": "com.allforu.HindiDramaPlugin",
@@ -754,11 +754,11 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HindiDrama-v8.cs3",
-    "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HindiDrama-v9.cs3",
+    "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v9 fixed new server-source parser)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/hindidrama.png",
-    "fileHash": "sha256-740325679129462f2279b8359f56878955d05a69b222a4836f6a09bf127efaae",
-    "fileSize": 61493
+    "fileHash": "sha256-63ea0e7572c079c668af9b743472dc1ad8d5af1e759a38424276f97abafecc8f",
+    "fileSize": 49689
   },
   {
     "version": 12,

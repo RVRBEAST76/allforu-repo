@@ -154,7 +154,7 @@
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/reanime.png"
   },
   {
-    "version": 6,
+    "version": 7,
     "internalName": "An1me",
     "name": "An1me",
     "pluginClassName": "com.allforu.An1mePlugin",
@@ -169,14 +169,14 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/An1me-v6.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/An1me-v7.cs3",
     "description": "An1me - Anime \u03bc\u03b5 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03bf\u03cd\u03c2 \u03c5\u03c0\u03cc\u03c4\u03b9\u03c4\u03bb\u03bf\u03c5\u03c2 \u03ba\u03b1\u03b9 \u03bc\u03b5\u03c4\u03b1\u03b3\u03bb\u03ce\u03c4\u03c4\u03b9\u03c3\u03b7 (Greek subs & dub)",
-    "iconUrl": "https://an1me.to/wp-content/uploads/2024/12/logo_copy.png",
-    "fileHash": "sha256-c69e2e6ea7d3905b3a56554765de00e176f02ce20c32fa0a21d40e9ba735a317",
-    "fileSize": 77647
+    "iconUrl": "https://images.weserv.nl/?url=ssl:an1me.to/wp-content/uploads/2024/12/logo_copy.png&w=512&h=512&fit=contain",
+    "fileHash": "sha256-152d5d1ccb80145d77e371e29dbaf454bcd2929b07c50824bcf2a7ad69260fb9",
+    "fileSize": 77646
   },
   {
-    "version": 19,
+    "version": 20,
     "internalName": "Animeav1",
     "name": "AnimeAv1",
     "pluginClassName": "com.allforu.Animeav1Plugin",
@@ -191,10 +191,10 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animeav1-v19.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animeav1-v20.cs3",
     "description": "AnimeAv1 - Anime en espanol latino (multi-servidor, sub)",
-    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/animeav1.png",
-    "fileHash": "sha256-21c29d3ef887cf8493b57e1b7631fc1d97954fa81f60895c4b048fe0d103b481",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:animeav1.com/img/logo-dark.svg&w=512&h=512&fit=contain",
+    "fileHash": "sha256-c5708d4818899d31f1a330c8310a657758ce037cf5f0f668df6926ad77c72a1b",
     "fileSize": 44550
   },
   {
@@ -220,7 +220,7 @@
     "fileSize": 45682
   },
   {
-    "version": 19,
+    "version": 20,
     "internalName": "Netcinez",
     "name": "Netcinez",
     "pluginClassName": "com.allforu.NetcinezPlugin",
@@ -235,10 +235,10 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Netcinez-v19.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Netcinez-v20.cs3",
     "description": "Netcinez - Filmes, Series & Animes dublados (Portugues)",
-    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/netcinez.png",
-    "fileHash": "sha256-35b543945799425e81c7993761f23e2f509ec6cf939709e121e5828add2b5082",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:cdn.bcdn.zip/wp-content/uploads/2017/04/netcine-header-ALT-1.png&w=512&h=512&fit=contain",
+    "fileHash": "sha256-e82d6005fdac4a4984911d81a4aebcfdf11166a1855c854c67a2df42dce04d07",
     "fileSize": 64705
   },
   {
@@ -421,7 +421,7 @@
     "fileSize": 48108
   },
   {
-    "version": 11,
+    "version": 12,
     "internalName": "AnimePhoenix",
     "name": "Anime Phoenix",
     "pluginClassName": "com.allforu.AnimePhoenixPlugin",
@@ -436,10 +436,10 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimePhoenix-v11.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimePhoenix-v12.cs3",
     "description": "Anime Phoenix - Arabic anime streaming (\u0627\u0646\u0645\u064a \u0645\u062a\u0631\u062c\u0645)",
-    "iconUrl": "https://anime-phoenix.com/wp-content/uploads/2025/06/cropped-Icon-Cover2-1-192x192.jpg",
-    "fileHash": "sha256-5c5caf0bf9077cf98c97e145095270ff7db3f340b77e6a7d3137fa9ea3ba9e09",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime-phoenix.com&sz=256",
+    "fileHash": "sha256-43f6a5cd9c33e312713876d9aa95824a18b37fac962b4da20719922ed3401c0b",
     "fileSize": 50246
   },
   {
@@ -465,7 +465,7 @@
     "fileSize": 56934
   },
   {
-    "version": 10,
+    "version": 11,
     "internalName": "Movie2K",
     "name": "Movie2K",
     "pluginClassName": "com.allforu.Movie2KPlugin",
@@ -480,10 +480,10 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Movie2K-v10.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Movie2K-v11.cs3",
     "description": "Movie2K - Filme und Serien online (German)",
-    "iconUrl": "https://movie2k.cx/img/logo.png",
-    "fileHash": "sha256-2e381fd59335e6bbad8f8b6928929395120954cedf4c29ced20e8e0607639994",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:movie2k.cx/img/logo.png&w=512&h=512&fit=contain",
+    "fileHash": "sha256-000c40a95f95f69807ab033e8465147a697249595a45b4c8625f144d5524517a",
     "fileSize": 47702
   },
   {
@@ -553,7 +553,7 @@
     "fileSize": 44312
   },
   {
-    "version": 11,
+    "version": 12,
     "internalName": "Kinogo",
     "name": "Kinogo",
     "pluginClassName": "com.allforu.KinogoPlugin",
@@ -568,10 +568,10 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Kinogo-v11.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Kinogo-v12.cs3",
     "description": "Kinogo - Russian movies & series (\u0444\u0438\u043b\u044c\u043c\u044b \u0438 \u0441\u0435\u0440\u0438\u0430\u043b\u044b)",
-    "iconUrl": "https://kinogo.la/templates/Kinogo/images/favicon/apple-touch-icon.png",
-    "fileHash": "sha256-e7815c069523051dcbfa75cbda529a5fe05156268b0bb6fb9ce330088a680ef3",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:kinogo.la/templates/Kinogo/images/favicon/apple-touch-icon.png&w=512&h=512&fit=contain",
+    "fileHash": "sha256-4599d9deace7966a9ce08bc88aeb1078082b973de33683247a27a1f4f763f04a",
     "fileSize": 46220
   },
   {
@@ -735,7 +735,7 @@
     "fileSize": 58313
   },
   {
-    "version": 11,
+    "version": 12,
     "internalName": "PelishaxPro",
     "name": "PelishaxPro",
     "pluginClassName": "com.allforu.PelishaxProPlugin",
@@ -752,11 +752,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/PelishaxPro-v11.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/PelishaxPro-v12.cs3",
     "description": "PelishaxPro - Peliculas, series y anime en HD (Latino, Castellano y Subtitulado)",
-    "iconUrl": "https://pelishaxpro.com/assets/img/logo.png",
-    "fileHash": "sha256-4c26034842d9d1fa4285b1fcf2e3ff11b9a300cccde8eec07edd41eddc841e9d",
-    "fileSize": 78181
+    "iconUrl": "https://pelishaxpro.com/assets/img/apple-touch-icon.png",
+    "fileHash": "sha256-835e84515eac840514a73c56750811b146ed0d35ec5d24917a17ad9d9b415af7",
+    "fileSize": 78184
   },
   {
     "version": 9,
@@ -896,7 +896,7 @@
     "fileSize": 45663
   },
   {
-    "version": 7,
+    "version": 8,
     "internalName": "HDMozi",
     "name": "HDMozi",
     "pluginClassName": "com.allforu.HDMoziPlugin",
@@ -911,14 +911,14 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v7.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v8.cs3",
     "description": "HDMozi - Magyar filmek \u00e9s sorozatok online (Hungarian, HD)",
-    "iconUrl": "https://hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg",
-    "fileHash": "sha256-1c525a32f4ff8f0aebb6a51843075334e52f9d3415c3b943024f76c2cdd8f31a",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg&w=512&h=512&fit=cover",
+    "fileHash": "sha256-02332ba2be46a2aea3253d7e33aa43669aa2392c156a6f17a6915c828b256323",
     "fileSize": 59385
   },
   {
-    "version": 6,
+    "version": 7,
     "internalName": "Dizipal",
     "name": "Dizipal",
     "pluginClassName": "com.allforu.DizipalPlugin",
@@ -932,14 +932,14 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Dizipal-v6.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Dizipal-v7.cs3",
     "description": "Dizipal - T\u00fcrk\u00e7e altyaz\u0131l\u0131 ve dublajl\u0131 yabanc\u0131 diziler (Turkish subs & dubs)",
-    "iconUrl": "https://dizipal1453.com/wp-content/uploads/2026/04/dpalsymbol.png",
-    "fileHash": "sha256-726665a4f1548884215421a8f1236eca5b2f5447880839121b47a93b37fa0f7c",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:dizipal1453.com/wp-content/uploads/2026/04/dpalsymbol.png&w=512&h=512&fit=contain",
+    "fileHash": "sha256-d94752eb6ee8c9d92af2aa7731e823098b9c2db21f82049ea3993b3a4f590888",
     "fileSize": 59841
   },
   {
-    "version": 6,
+    "version": 7,
     "internalName": "MoviesNiPipay",
     "name": "Movies Ni Pipay",
     "pluginClassName": "com.allforu.MoviesNiPipayPlugin",
@@ -954,10 +954,10 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MoviesNiPipay-v6.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MoviesNiPipay-v7.cs3",
     "description": "Movies Ni Pipay - Filipino movies & series (Tagalog, HD, fast updates)",
-    "iconUrl": "https://moviesnipipay.me/wp-content/uploads/2019/11/Movies-Ni-Pipay_small.png",
-    "fileHash": "sha256-371ee5f186e131618c6466d340f379f40364a6726fe4c4dd223acec7a6c51afe",
+    "iconUrl": "https://i1.wp.com/moviesnipipay.me/wp-content/uploads/2022/04/cropped-mviesnipipayfavicon-192x192.png",
+    "fileHash": "sha256-bf2b7e9f601b2625e3351ae0dfd680c76bb119491baf6e7f7ae064bceda55d90",
     "fileSize": 57391
   },
   {
@@ -982,7 +982,7 @@
     "fileSize": 43772
   },
   {
-    "version": 7,
+    "version": 8,
     "internalName": "Bombuj",
     "name": "Bombuj",
     "pluginClassName": "com.allforu.BombujPlugin",
@@ -997,14 +997,14 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Bombuj-v7.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Bombuj-v8.cs3",
     "description": "Bombuj - \u010cesk\u00e9 a slovensk\u00e9 filmy a seri\u00e1ly online",
-    "iconUrl": "https://www.bombuj.si/images/favicon.png",
-    "fileHash": "sha256-a40159012741e00ec24ca0d89b34034d602be10ba46b60e2b672c86ebd123e70",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:www.bombuj.si/images/favicon.png&w=512&h=512&fit=contain",
+    "fileHash": "sha256-3a23b078bbc93f07f1079a6adc3ef6d9b0b42d9b0596cf5f72019e9dc1bda828",
     "fileSize": 83543
   },
   {
-    "version": 7,
+    "version": 8,
     "internalName": "AnimeVillage",
     "name": "AnimeVillage",
     "pluginClassName": "com.allforu.AnimeVillagePlugin",
@@ -1019,14 +1019,14 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v7.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v8.cs3",
     "description": "AnimeVillage - Anime series, movies & OVAs with English subs and dubs (multi-quality HLS)",
-    "iconUrl": "https://www.animevillage.org/opengraph-image",
-    "fileHash": "sha256-e516775783961dfdfc3cef6742af26e09edac361dd09a35f2e39ba3c25916bab",
+    "iconUrl": "https://images.weserv.nl/?url=ssl:www.animevillage.org/opengraph-image&w=512&h=512&fit=contain",
+    "fileHash": "sha256-2b48f5443e1dd6b39f77e0bc8f611c49e3b51362ee2c257be95b981b2e7cbc53",
     "fileSize": 55121
   },
   {
-    "version": 2,
+    "version": 3,
     "internalName": "Animetsu",
     "name": "Animetsu",
     "pluginClassName": "com.allforu.AnimetsuPlugin",
@@ -1041,10 +1041,10 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v3.cs3",
     "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
-    "iconUrl": "https://animetsu.site/android-chrome-512x512.png",
-    "fileHash": "sha256-5f49077e5fe180e7f83e261f5674dc926d1db2261195daa675bb4f7b6b75a663",
+    "iconUrl": "https://animetsu.site/apple-touch-icon.png",
+    "fileHash": "sha256-d3ff95586f33c6ab94db5dd12d70041c6b86cd2f00f3a725447fc8e74d103c97",
     "fileSize": 71866
   },
   {

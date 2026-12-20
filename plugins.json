@@ -711,6 +711,28 @@
     "fileSize": 73416
   },
   {
+    "version": 1,
+    "internalName": "UniqueStream",
+    "name": "UniqueStream",
+    "pluginClassName": "com.allforu.UniqueStreamPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "ko",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v1.cs3",
+    "description": "UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)",
+    "iconUrl": "https://uniquestream.net/wp-content/uploads/2025/02/cropped-png-192x192.png",
+    "fileHash": "sha256-9224770ef3f4a1878e91b407a805634d4effb8a2d2999ec68572e6f2c10a3432",
+    "fileSize": 64294
+  },
+  {
     "version": 11,
     "internalName": "TamilTvToons",
     "name": "TamilTvToons",

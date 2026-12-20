@@ -687,7 +687,7 @@
     "fileSize": 55994
   },
   {
-    "version": 12,
+    "version": 13,
     "internalName": "LaMovie",
     "name": "LaMovie",
     "pluginClassName": "com.allforu.LaMoviePlugin",
@@ -704,11 +704,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v12.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v13.cs3",
     "description": "LaMovie - Peliculas, series y anime en HD (Spanish)",
     "iconUrl": "https://lamovie.org/wp-content/uploads/2025/05/cropped-La.movie_-192x192.png",
-    "fileHash": "sha256-5f0e918f8fb35b5d167258aac0a003b5935c6140808ef123a8e508e62b0a141b",
-    "fileSize": 59548
+    "fileHash": "sha256-fdb20b90132ceee5205f999f0075a5bb982366ccfc7f1b4a168a286898db55c4",
+    "fileSize": 61820
   },
   {
     "version": 11,

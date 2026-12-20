@@ -896,7 +896,7 @@
     "fileSize": 45663
   },
   {
-    "version": 8,
+    "version": 9,
     "internalName": "HDMozi",
     "name": "HDMozi",
     "pluginClassName": "com.allforu.HDMoziPlugin",
@@ -911,11 +911,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v8.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v9.cs3",
     "description": "HDMozi - Magyar filmek \u00e9s sorozatok online (Hungarian, HD)",
     "iconUrl": "https://images.weserv.nl/?url=ssl:hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg&w=512&h=512&fit=cover",
-    "fileHash": "sha256-02332ba2be46a2aea3253d7e33aa43669aa2392c156a6f17a6915c828b256323",
-    "fileSize": 59385
+    "fileHash": "sha256-d6da1f4fbdac0d29cd3d3c6439c0231c061aec05212236f42d120d9bf2967d72",
+    "fileSize": 66670
   },
   {
     "version": 7,

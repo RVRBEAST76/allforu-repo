@@ -79,7 +79,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Cinebetix | Movie, TvSeries, Anime, AnimeMovie, Live | 13 | Working |
 | AllTV4U | Live, Movie, TvSeries | 9 | Working |
 | BB Live | Live | 1 | Working |
-| HDMozi | Movie, TvSeries | 8 | Working |
+| HDMozi | Movie, TvSeries | 9 | Working |
 | Dizipal | TvSeries | 7 | Working |
 | Movies Ni Pipay | Movie, TvSeries | 7 | Working |
 | MicroTV | Movie | 8 | Working |

@@ -40,7 +40,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Name | TV Types | Version | Status |
 |------|----------|---------|--------|
 | All4U Rate | Movie | 16 | Working |
-| NoirX | Movie, TvSeries | 13 | Working |
+| NoirX | Movie, TvSeries | 14 | Working |
 | MovieBox | Movie, TvSeries | 97 | Working |
 | AllOtt | Movie, TvSeries | 12 | Working |
 | JioTV | Movie, TvSeries | 52 | Working |

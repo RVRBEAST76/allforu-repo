@@ -21,7 +21,7 @@
     "fileSize": 70210
   },
   {
-    "version": 14,
+    "version": 15,
     "internalName": "NoirX",
     "name": "NoirX",
     "pluginClassName": "com.allforu.NoirXPlugin",
@@ -36,11 +36,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v14.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v15.cs3",
     "description": "NoirX - Movies & TV shows in HD (multi-language, multi-quality, subtitles)",
     "iconUrl": "https://noirx.me/apple-touch-icon.png",
-    "fileHash": "sha256-e9004d8fd2b5532534ff99e78c86defdcaf7066b0c8e29a35da58da521071e8a",
-    "fileSize": 95322
+    "fileHash": "sha256-aae14d643746b7a6b6d38bdcf132f3dddc9e3891ab6d397ef09b2fe5b9b6675b",
+    "fileSize": 80724
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",

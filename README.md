@@ -71,7 +71,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | KissAsianTV | TvSeries, Movie | 2 | Working |
 | 1Waves | Movie, TvSeries | 3 | Working |
 | LaMovie | Movie, TvSeries, Anime, AnimeMovie | 16 | Working |
-| UniqueStream | Movie, TvSeries | 1 | Working |
+| UniqueStream | Movie, TvSeries | 2 | Working |
 | TamilTvToons | Movie, TvSeries, Anime, AnimeMovie | 11 | Working |
 | PelishaxPro | Movie, TvSeries, Anime, AnimeMovie | 12 | Working |
 | Bilibili | Others, Movie, TvSeries | 9 | Working |

@@ -711,7 +711,7 @@
     "fileSize": 73416
   },
   {
-    "version": 1,
+    "version": 2,
     "internalName": "UniqueStream",
     "name": "UniqueStream",
     "pluginClassName": "com.allforu.UniqueStreamPlugin",
@@ -726,11 +726,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v1.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v2.cs3",
     "description": "UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)",
     "iconUrl": "https://uniquestream.net/wp-content/uploads/2025/02/cropped-png-192x192.png",
-    "fileHash": "sha256-9224770ef3f4a1878e91b407a805634d4effb8a2d2999ec68572e6f2c10a3432",
-    "fileSize": 64294
+    "fileHash": "sha256-f3e6ad77862ad81e6bbc08bf1e885117aca731deb1d1e96bae061b50ca96667c",
+    "fileSize": 72922
   },
   {
     "version": 11,

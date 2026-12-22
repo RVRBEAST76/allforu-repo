@@ -849,7 +849,7 @@
     "fileSize": 85670
   },
   {
-    "version": 19,
+    "version": 20,
     "internalName": "Cinebetix",
     "name": "Cinebetix",
     "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -867,11 +867,11 @@
       "Live"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v19.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v20.cs3",
     "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino). Incluye verificacion Cloudflare con raton virtual para Android TV y control remoto.",
     "iconUrl": "https://www.cinebetix.com/icon-512.png",
-    "fileHash": "sha256-3d7b314caa18cb6e9c27fd5f2185a1c9508e023cc531080ccf4b3a58cdd45a5a",
-    "fileSize": 137378
+    "fileHash": "sha256-62f2105e3677cb47ee55c00d411f93fb7b32f2d41ab1c5cd3d8eaf4d29174aca",
+    "fileSize": 142012
   },
   {
     "version": 9,

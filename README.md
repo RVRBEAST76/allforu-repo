@@ -88,7 +88,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | AnimeVillage | Anime, AnimeMovie | 8 | Working |
 | Animetsu | Anime, AnimeMovie | 3 | Working |
 | WatchAnimeWorld | Anime, AnimeMovie | 7 | Working |
-| QuickPlay | TvSeries | 3 | Working |
+| QuickPlay | TvSeries | 4 | Working |
 
 *Auto-updated on every build.*
 

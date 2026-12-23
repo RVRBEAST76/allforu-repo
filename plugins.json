@@ -1092,7 +1092,7 @@
     "fileSize": 55395
   },
   {
-    "version": 3,
+    "version": 4,
     "internalName": "QuickPlay",
     "name": "QuickPlay",
     "pluginClassName": "com.allforu.QuickPlayPlugin",
@@ -1106,10 +1106,10 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/QuickPlay-v3.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/QuickPlay-v4.cs3",
     "description": "QuickPlay - 52 short-drama OTTs in one plugin (pick platforms in settings; per-OTT Home rows, search, subtitles & HLS/MP4 playback)",
     "iconUrl": "https://www.quickplay.my.id/icon.png",
-    "fileHash": "sha256-d8a1756c817a373353956a638b3d6ee73b26e57e42000b043ee16c465d4d10d6",
-    "fileSize": 70675
+    "fileHash": "sha256-f38c46993771621fa55373b0b804daa370c34d0c6ff46749c9f899d2de72908a",
+    "fileSize": 71125
   }
 ]

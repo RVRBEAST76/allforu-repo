@@ -41,8 +41,8 @@ The page source and setup notes are in [`support-site/`](support-site/).
 |------|----------|---------|--------|
 | All4U Rate | Movie | 16 | Working |
 | NoirX | Movie, TvSeries | 15 | Working |
-| MovieBox | Movie, TvSeries | 97 | Working |
-| AllOtt | Movie, TvSeries | 12 | Working |
+| MovieBox | Movie, TvSeries | 98 | Working |
+| AllOtt | Movie, TvSeries | 13 | Working |
 | JioTV | Movie, TvSeries | 52 | Working |
 | M3U Player | Movie, TvSeries | 35 | Working |
 | Re:ANIME | AnimeMovie, Anime, OVA | 37 | Working |
@@ -53,7 +53,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Chikianimation | Movie, Anime | 18 | Working |
 | OHLI24 | Anime, AnimeMovie | 18 | Working |
 | AniVortex | Anime, AnimeMovie, Movie, TvSeries | 20 | Working |
-| AllDubz | Movie, TvSeries, Anime, AnimeMovie | 20 | Working |
+| AllDubz | Movie, TvSeries, Anime, AnimeMovie | 21 | Working |
 | Comix | Anime, Others | 15 | Working |
 | SmartTube | Others, Movie | 13 | Working |
 | SimpMusic | Music | 10 | Working |
@@ -83,7 +83,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | HDMozi | Movie, TvSeries | 9 | Working |
 | Dizipal | TvSeries | 7 | Working |
 | Movies Ni Pipay | Movie, TvSeries | 7 | Working |
-| MicroTV | Movie | 8 | Working |
+| MicroTV | Movie | 9 | Working |
 | Bombuj | Movie, TvSeries | 8 | Working |
 | AnimeVillage | Anime, AnimeMovie | 8 | Working |
 | Animetsu | Anime, AnimeMovie | 3 | Working |

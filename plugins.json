@@ -44,10 +44,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
-    "fileHash": "sha256-868755daddedbc49b96cbdf1f148e2fa3741c9c038f28f03903fd79ae1c7ad5f",
+    "fileHash": "sha256-de84238f8e37c8e8c236219eb11b848386eb2524ad003499264db46304957346",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "fileSize": 98699,
+    "fileSize": 103361,
     "status": 1,
     "language": "en",
     "authors": [
@@ -57,15 +57,15 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 98,
+    "version": 99,
     "internalName": "MovieBox",
     "description": "MovieBox - Movies, Series & Anime in Tamil, English, Hindi, Telugu, Malayalam & more",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v98.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v99.cs3",
     "name": "MovieBox",
     "pluginClassName": "com.allforu.StreamBoxPlugin"
   },
   {
-    "version": 13,
+    "version": 14,
     "internalName": "AllOtt",
     "name": "AllOtt",
     "pluginClassName": "com.allforu.allott.AllOttPlugin",
@@ -80,11 +80,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v13.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v14.cs3",
     "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-7ba7dba0a493de651613b36f2fbafe3c73f58f128e67c1648f0605da22a1941e",
-    "fileSize": 130910
+    "fileHash": "sha256-2f8bf3c0a8ca46aea8df6c7ab13a6a19750baea9d9e6160e13689507b311c83f",
+    "fileSize": 135028
   },
   {
     "version": 52,
@@ -310,7 +310,7 @@
     "fileSize": 72145
   },
   {
-    "version": 21,
+    "version": 22,
     "internalName": "NetNaija",
     "name": "AllDubz",
     "pluginClassName": "com.allforu.NetNaijaPlugin",
@@ -327,11 +327,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NetNaija-v21.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NetNaija-v22.cs3",
     "description": "AllDubz - Movies, series & anime in every region dub (configurable host, sources & sections)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alldubz.png",
-    "fileHash": "sha256-37abcbf045caaae3b1b47c4c27971d7e340c5c1a83702b7464ef85fd1b5fe612",
-    "fileSize": 116730
+    "fileHash": "sha256-e3da9f8e5bfd2ef5e2786947e3cea6d5558f2367accbe76f30494b8b9dd6de83",
+    "fileSize": 121381
   },
   {
     "version": 15,

@@ -41,8 +41,8 @@ The page source and setup notes are in [`support-site/`](support-site/).
 |------|----------|---------|--------|
 | All4U Rate | Movie | 16 | Working |
 | NoirX | Movie, TvSeries | 15 | Working |
-| MovieBox | Movie, TvSeries | 98 | Working |
-| AllOtt | Movie, TvSeries | 13 | Working |
+| MovieBox | Movie, TvSeries | 99 | Working |
+| AllOtt | Movie, TvSeries | 14 | Working |
 | JioTV | Movie, TvSeries | 52 | Working |
 | M3U Player | Movie, TvSeries | 35 | Working |
 | Re:ANIME | AnimeMovie, Anime, OVA | 37 | Working |
@@ -53,7 +53,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Chikianimation | Movie, Anime | 18 | Working |
 | OHLI24 | Anime, AnimeMovie | 18 | Working |
 | AniVortex | Anime, AnimeMovie, Movie, TvSeries | 20 | Working |
-| AllDubz | Movie, TvSeries, Anime, AnimeMovie | 21 | Working |
+| AllDubz | Movie, TvSeries, Anime, AnimeMovie | 22 | Working |
 | Comix | Anime, Others | 15 | Working |
 | SmartTube | Others, Movie | 13 | Working |
 | SimpMusic | Music | 10 | Working |

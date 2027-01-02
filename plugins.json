@@ -310,7 +310,7 @@
     "fileSize": 72145
   },
   {
-    "version": 23,
+    "version": 24,
     "internalName": "NetNaija",
     "name": "AllDubz",
     "pluginClassName": "com.allforu.NetNaijaPlugin",
@@ -327,11 +327,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NetNaija-v23.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NetNaija-v24.cs3",
     "description": "AllDubz - Movies, series & anime in every region dub (configurable host, sources & sections)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alldubz.png",
-    "fileHash": "sha256-76e0bf077942b934e753fb2fe051dcb182a82df4b3de5f7b6bab5b2204022348",
-    "fileSize": 146536
+    "fileHash": "sha256-d191e3b45a347db3fe3a1675a61ccf9d531e6f33dda28d54786b5c6e03c22dda",
+    "fileSize": 146721
   },
   {
     "version": 15,

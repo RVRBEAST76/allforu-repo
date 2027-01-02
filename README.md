@@ -53,7 +53,7 @@ The page source and setup notes are in [`support-site/`](support-site/).
 | Chikianimation | Movie, Anime | 18 | Working |
 | OHLI24 | Anime, AnimeMovie | 18 | Working |
 | AniVortex | Anime, AnimeMovie, Movie, TvSeries | 20 | Working |
-| AllDubz | Movie, TvSeries, Anime, AnimeMovie | 23 | Working |
+| AllDubz | Movie, TvSeries, Anime, AnimeMovie | 24 | Working |
 | Comix | Anime, Others | 15 | Working |
 | SmartTube | Others, Movie | 13 | Working |
 | SimpMusic | Music | 10 | Working |
